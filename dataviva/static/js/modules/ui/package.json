@@ -21,7 +21,7 @@
     "lzutf8": "^0.5.5",
     "vue": "^2.5.16",
     "vue-hot-reload-api": "^2.3.0",
-    "vue-i18n": "^8.0.0"
+    "vue-i18n": "^11.4.22"
   },
   "devDependencies": {
     "@vue/component-compiler-utils": "^2.1.0",
